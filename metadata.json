@@ -1,0 +1,6 @@
+{
+  "name": "GEUNGJIGYONG® — Visual Communication Design Studio",
+  "description": "기업과 공공기관을 위한 시각디자인 전문 스튜디오 긍지굥. 기획부터 편집, 브랜드, 전시, 인쇄·제작 감리까지 완성도 높은 솔루션을 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
